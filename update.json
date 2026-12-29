@@ -1,7 +1,7 @@
 {
   "version": "7.1.0",
   "url": "https://github.com/mengboomboom/Terrace-Arena-Updates/releases/download/v7.1.0/Terrace_Arena_Broadcast_V7_1_0_Auto_Updater_Created_by_Meng.zip",
-  "sha256": "2472f7921bdffcf79dbe0d9de17c0cae2a0c1691e66d35a260b2b53bbdbd22e3",
+  "sha256": "7124ec37df2ce77b623bb771b1da7b615c098a9d75c7026ff1fdbbefca930d95",
   "size": 81436188,
   "notes": "เพิ่ม Auto Updater: ตรวจสอบและดาวน์โหลดอัตโนมัติ ตรวจ SHA-256 และรอการยืนยันก่อนติดตั้ง พร้อมสำรองไฟล์โปรแกรมและเก็บข้อมูลการแข่งขันเดิม"
 }

@@ -1,7 +1,7 @@
-{ 
-  "version": "7.2.0",
-  "url": "https://github.com/mengboomboom/Terrace-Arena-Updates/releases/download/v7.2.0/Terrace_Arena_Broadcast_V7_2_0_League_Top_Scorers_Created_by_Meng.zip",
+{
+  "version": "7.3.0",
+  "url": "https://github.com/mengboomboom/Terrace-Arena-Updates/releases/download/v7.3.0/Terrace_Arena_Broadcast_V7_3_0_Smart_Top_Scorers_Created_by_Meng.zip",
   "sha256": "b3ec6f7aeab1774ad97794d2ce3dfe8cc979f17f0ad5d97a9aa7811a5a17ff12",
-  "size": 80758617,
-  "notes": "เพิ่มระบบดาวซัลโวแยกตามลีก ให้แสดงนักเตะตามลีกที่เลือก"
+  "size": 80759092,
+  "notes": "ปรับปรุงระบบดาวซัลโว Smart Top Scorers: ตารางนักเตะ เพิ่ม/ลดประตูอัตโนมัติ และแยกข้อมูลตามลีก"
 }

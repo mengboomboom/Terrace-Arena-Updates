@@ -1,8 +1,7 @@
 {
-  "version": "7.3.1",
-  "url": "https://github.com/mengboomboom/Terrace-Arena-Updates/releases/download/v7.3.1/Terrace_Arena_Broadcast_V7_3_1_Team_Goals_Entry_Created_by_Meng.zip",
-  "sha256": "594e56f0a51e7d7e10d9e2a4bad0d6bf6cb629fe57fc3477a3f4e5bb40b88c0d",
-  "size": 80758875,
-  "notes": "ปรับระบบดาวซัลโวเป็นตารางแยกตามลีก เลือกทีมจากทีมที่มีอยู่ และจัดการจำนวนประตู"
+  "version": "7.3.2",
+  "url": "https://github.com/mengboomboom/Terrace-Arena-Updates/releases/download/v7.3.2/Terrace_Arena_Broadcast_V7_3_2_Smart_Top_Scorers_Created_by_Meng.zip",
+  "sha256": "5a99f3d47cb2a24cf09bf8d281bf2d7b150c3c29960e9f2f8d9d2568487be5ff",
+  "size": 1646654,
+  "notes": "ระบบดาวซัลโวรายบุคคล แยกลีกและทีม สะสมประตูตามเบอร์เสื้อ พร้อมหน้าแยกและกราฟิก OBS"
 }
-
